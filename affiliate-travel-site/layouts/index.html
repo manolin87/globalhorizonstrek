@@ -1,15 +1,10 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ .Site.Title }} - {{ .Site.Params.description }}</title>
+{{ define "title" }}<title>{{ .Site.Title }} - {{ .Site.Params.description }}</title>{{ end }}
+
+{{ define "meta" }}
   <meta name="description" content="{{ .Site.Params.description }}">
-  <link rel="stylesheet" href="/css/styles.css">
-</head>
-<body>
-  {{ partial "header.html" . }}
-  
+{{ end }}
+
+{{ define "main" }}
   <section class="hero">
     <div class="container">
       <h1>🏔️ Descubre Tu Próxima Aventura</h1>
@@ -96,8 +91,4 @@
     </div>
   </section>
   
-  {{ partial "chat-widget.html" . }}
-  {{ partial "footer.html" . }}
-  {{ partial "search-script.html" . }}
-</body>
-</html>
+{{ end }}

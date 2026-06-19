@@ -1,15 +1,10 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ .Title }} - {{ .Site.Title }}</title>
+{{ define "title" }}<title>{{ .Title }} - {{ .Site.Title }}</title>{{ end }}
+
+{{ define "meta" }}
   <meta name="description" content="{{ .Params.meta_description }}">
-  <link rel="stylesheet" href="/css/styles.css">
-</head>
-<body>
-  {{ partial "header.html" . }}
-  
+{{ end }}
+
+{{ define "main" }}
   <article class="section">
     <div class="container">
       <div style="max-width:900px;margin:0 auto;">
@@ -59,9 +54,4 @@
       </div>
     </div>
   </article>
-  
-  {{ partial "chat-widget.html" . }}
-  {{ partial "footer.html" . }}
-  {{ partial "search-script.html" . }}
-</body>
-</html>
+{{ end }}

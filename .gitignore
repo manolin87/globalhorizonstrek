@@ -1,11 +1,11 @@
 ```
-# Hugo specific ignores
+# Build artifacts
 public/
 resources/
 .hugo_build.lock
 
 # Dependencies
-node_modules/
+themes/
 
 # Logs and temp files
 *.log
@@ -19,13 +19,9 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
 
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
 ```

@@ -1,15 +1,10 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog - {{ .Site.Title }}</title>
+{{ define "title" }}<title>Blog - {{ .Site.Title }}</title>{{ end }}
+
+{{ define "meta" }}
   <meta name="description" content="Artículos, consejos y guías sobre trekking y viajes de aventura">
-  <link rel="stylesheet" href="/css/styles.css">
-</head>
-<body>
-  {{ partial "header.html" . }}
-  
+{{ end }}
+
+{{ define "main" }}
   <section class="section">
     <div class="container">
       <h1 class="section-title">📝 Blog de Viajes y Trekking</h1>
@@ -39,9 +34,4 @@
       </div>
     </div>
   </section>
-  
-  {{ partial "chat-widget.html" . }}
-  {{ partial "footer.html" . }}
-  {{ partial "search-script.html" . }}
-</body>
-</html>
+{{ end }}
