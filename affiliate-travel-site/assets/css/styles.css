@@ -1,9 +1,9 @@
 /* TailwindCSS base styles */
 :root {
-  --color-primary: #FF6B35;
-  --color-secondary: #004E89;
-  --color-accent: #FFD23F;
-  --color-success: #2EC4B6;
+  --color-primary: #0F7A85;
+  --color-secondary: #42474A;
+  --color-accent: #FDD028;
+  --color-success: #8DB848;
   --color-background: #F7FFF7;
 }
 
